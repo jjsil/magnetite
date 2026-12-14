@@ -1,0 +1,3 @@
+# Stop on a Node older than package.json's "engines": pnpm would only
+# warn, then leave out the bundler's native binary.
+engineStrict: true
